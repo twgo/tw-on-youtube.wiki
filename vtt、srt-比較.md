@@ -1,6 +1,6 @@
-格式預設vtt但srt一般player才吃
-vtt多了來源語言類型/srt多了句子序數
-二者末行皆空2行，句間空一行，本專案傾向存vtt
+格式預設vtt但srt一般player才吃  
+vtt多了來源語言類型/srt多了句子序數  
+二者末行皆空2行，句間空一行，本專案傾向存vtt  
 
 ```vtt
 WEBVTT
