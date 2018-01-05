@@ -2,6 +2,7 @@
 vtt多了來源語言類型/srt多了句子序數  
 二者末行皆空2行，句間空一行，本專案傾向存vtt  
 
+# vtt
 ```vtt
 WEBVTT
 Kind: captions
@@ -23,6 +24,7 @@ Language: zh-TW
 ```
 
 
+# srt
 ```srt
 ...
 43
