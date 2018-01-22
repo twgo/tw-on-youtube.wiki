@@ -6,7 +6,7 @@
 在專案根目錄  
 `docker-compose build`  
 `docker-compose run web rails db:create`  
-`docker-compose run web rails db:migrate RAILS_ENV=development`
+`docker-compose run web rails db:migrate RAILS_ENV=development`  
 `docker-compose up`  
 應能一鍵啟用服務  
 可至  
