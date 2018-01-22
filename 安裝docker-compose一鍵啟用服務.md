@@ -1,8 +1,11 @@
 安裝 docker-compose  
 `https://docs.docker.com/compose/install/`  
+`git clone https://github.com/twgo/tw-on-youtube.git`  
+註：目前docker在branch w3_devops 請 
+`git checkout w3_devops`
 在專案根目錄  
 `docker-compose up --build`  
 應能一鍵啟用服務  
 可至  
 `localhost:3000`  
-操作  
+操作
