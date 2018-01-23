@@ -4,6 +4,7 @@ clone 專案
 `git clone https://github.com/twgo/tw-on-youtube.git`  
 註：目前docker在branch w3_devops 請  
 `git checkout w3_devops`  
+啟動 docker.app
 在專案根目錄  
 `docker-compose build`  
 `docker-compose run web rails db:create`  
