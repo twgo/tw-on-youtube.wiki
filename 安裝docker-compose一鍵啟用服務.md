@@ -14,3 +14,6 @@ clone 專案
 可至  
 `localhost:3000`  
 操作
+ctrl c可結束
+若連不上可能是上次關掉不順利
+可至tmp/pids/ 刪掉 server.pid
