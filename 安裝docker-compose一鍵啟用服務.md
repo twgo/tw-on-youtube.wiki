@@ -1,6 +1,6 @@
-安裝 [docker](https://docs.docker.com/engine/installation/linux/docker-ce/ubuntu/)
-安裝 [docker-compose](https://docs.docker.com/compose/install/)
-設定權限`sudo usermod -aG docker $USER`
+- 安裝 [docker](https://docs.docker.com/engine/installation/linux/docker-ce/ubuntu/)
+- 安裝 [docker-compose](https://docs.docker.com/compose/install/)
+- 設定權限`sudo usermod -aG docker $USER`
 
 clone 專案  
 `git clone https://github.com/twgo/tw-on-youtube.git`  
