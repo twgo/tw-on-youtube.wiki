@@ -1,3 +1,4 @@
+安裝 [docker](https://docs.docker.com/engine/installation/linux/docker-ce/ubuntu/)
 安裝 docker-compose  
 `https://docs.docker.com/compose/install/`  
 clone 專案  
