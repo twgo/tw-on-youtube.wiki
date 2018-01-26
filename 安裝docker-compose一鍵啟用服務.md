@@ -13,9 +13,14 @@ clone 專案
 應能一鍵啟用服務  
 可至  
 `localhost:3000`  
-操作
-ctrl c可結束
-若連不上可能是上次關掉不順利  
+進行操作  
+
+ctrl c可結束  
+但建議使用  
+`docker-compose stop` 
+可順利關閉  
+若連不上可能是上次 ctrl c 關掉不順利  
 可至tmp/pids/ 刪掉 server.pid  
-接著重跑
+接著重跑  
 `docker-compose up`  
+即可一鍵啟用
