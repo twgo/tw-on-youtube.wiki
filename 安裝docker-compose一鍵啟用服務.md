@@ -17,7 +17,7 @@ clone 專案
 
 ctrl c可結束  
 但建議使用  
-`docker-compose stop` 
+`docker-compose down`  
 可順利關閉  
 若連不上可能是上次 ctrl c 關掉不順利  
 可至tmp/pids/ 刪掉 server.pid  
