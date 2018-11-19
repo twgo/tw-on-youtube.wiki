@@ -9,7 +9,7 @@ clone 專案
 `docker-compose build`  
 `docker-compose run web rails db:create`  
 `docker-compose run web rails db:migrate RAILS_ENV=development`  
-`docker-compose up`  
+`docker-compose up -d`  
 應能一鍵啟用服務  
 可至  
 `localhost:3000`  
